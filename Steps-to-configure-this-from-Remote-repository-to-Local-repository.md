@@ -2,14 +2,14 @@ Welcome to the RobotFramework-1 wiki!
 
 ### To config username, password, email
 
-git config -global user.name "abc123"
-git config -global user.email "abc@abc.com"
-git config -global user.passowrd "abc123"
+1.git config -global user.name "abc123"
+2.git config -global user.email "abc@abc.com"
+3.git config -global user.passowrd "abc123"
 
 ### To check if the config is correct
-git config user.name
-git config user.email
-git config user.password
+1.git config user.name
+2.git config user.email
+3.git config user.password
 
 ### To create local repository
 1. Create a new folder first
